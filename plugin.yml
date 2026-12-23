@@ -1,0 +1,14 @@
+name: SirenHead
+version: '1.0'
+main: me.siren.SirenHead
+api-version: '1.21'
+commands:
+  sirenhead:
+    usage: /sirenhead <spawn|remove>
+    permission: sirenhead.use
+  skromnik:
+    usage: /skromnik <spawn|remove>
+    permission: sirenhead.use
+permissions:
+  sirenhead.use:
+    default: op
